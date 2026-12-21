@@ -1,10 +1,10 @@
 {
  "fonte": "Scopus",
  "origine": "scopus-pagina-autore",
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-21",
  "profilo_url": "https://www.scopus.com/authid/detail.uri?authorId=54975058100",
  "documenti": 96,
- "citazioni": 1912,
+ "citazioni": 1914,
  "h_index": 27,
  "pubblicazioni": [
   {
@@ -190,7 +190,7 @@
    "anno": 2025,
    "data": "2025-12-01",
    "doi": "10.1038/s43586-024-00379-3",
-   "citazioni": 68,
+   "citazioni": 69,
    "url_scheda": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85218849588&origin=AuthorProfile",
    "url_citazioni": "https://www.scopus.com/search/submit/citedby.uri?eid=2-s2.0-85218849588&src=s&origin=AuthorProfile",
    "tipo": "articolo",
@@ -786,8 +786,8 @@
    "url_scheda": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85097100870&origin=AuthorProfile",
    "url_citazioni": "https://www.scopus.com/search/submit/citedby.uri?eid=2-s2.0-85097100870&src=s&origin=AuthorProfile",
    "tipo": "articolo",
-   "open_access": true,
-   "url_oa": "https://doi.org/10.1016/j.chroma.2020.461721",
+   "open_access": false,
+   "url_oa": null,
    "autori": "B.A. Weggler, L.M. Dubois, N. Gawlitta, T. Gröger, J. Moncur, L. Mondello, S. Reichenbach, P. Tranchida, Z. Zhao, R. Zimmermann, M. Zoccali, J.-F. Focant",
    "scopus_id": "85097100870"
   },
@@ -798,7 +798,7 @@
    "anno": 2020,
    "data": "2020-11-01",
    "doi": "10.1016/j.trac.2020.116047",
-   "citazioni": 29,
+   "citazioni": 30,
    "url_scheda": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85092173290&origin=AuthorProfile",
    "url_citazioni": "https://www.scopus.com/search/submit/citedby.uri?eid=2-s2.0-85092173290&src=s&origin=AuthorProfile",
    "tipo": "review",
