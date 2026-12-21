@@ -1,0 +1,11 @@
+{
+ "_nota": "Interventi su invito. Aggiunga in cima i prossimi: compaiono in arancio come «In arrivo» fino al giorno di fine, poi passano da soli tra quelli già fatti. Date AAAA-MM-GG.",
+ "eventi": [
+  {"inizio": "2026-10-13", "fine": "2026-10-16", "evento": "EuSP2026 | GSAC2026", "luogo_it": "Santiago de Compostela", "luogo_en": "Santiago de Compostela", "ruolo_it": "Relazione su invito", "ruolo_en": "Invited lecture", "titolo": "Simplifying Sample Preparation with GC×GC for Sustainable Analytical Chemistry", "url": "https://www.usc.gal/en/conference/2026-eusp-gsac"},
+  {"inizio": "2026-10-08", "fine": "2026-10-09", "evento": "JMJC 14", "luogo_it": "Nizza", "luogo_en": "Nice", "ruolo_it": "Plenary lecture", "ruolo_en": "Plenary lecture", "titolo": "How Advanced Chromatography and Mass Spectrometry Techniques Transform the Analysis of Complex Matrices"},
+  {"inizio": "2025-06-09", "fine": "2025-06-13", "evento": "I Scuola Superiore di Chimica Analitica", "luogo_it": "Palermo", "luogo_en": "Palermo", "ruolo_it": "Lezione su invito", "ruolo_en": "Invited lesson", "titolo": "Fundamentals and applications of multidimensional chromatography"},
+  {"inizio": "2025-05-28", "fine": "2025-05-29", "evento": "CHROMtalks 2025 (LCGC)", "luogo_it": "online", "luogo_en": "online", "ruolo_it": "Relazione su invito", "ruolo_en": "Invited talk", "titolo": "Troubleshooting GC×GC Methods Is No Trouble"},
+  {"inizio": "2024-08-26", "fine": "2024-08-30", "evento": "XXVIII Congresso Nazionale SCI", "luogo_it": "Milano", "luogo_en": "Milan", "ruolo_it": "Keynote su invito", "ruolo_en": "Invited keynote", "titolo": ""},
+  {"inizio": "2023-01-30", "fine": "2023-02-01", "evento": "14th Multidimensional Chromatography Workshop", "luogo_it": "Liegi", "luogo_en": "Liège", "ruolo_it": "Lezione su invito", "ruolo_en": "Invited lecture", "titolo": ""}
+ ]
+}

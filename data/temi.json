@@ -1,0 +1,83 @@
+{
+ "_nota": "Temi di ricerca: ogni pubblicazione riceve i temi il cui schema (espressione regolare, senza maiuscole) compare nel titolo.",
+ "temi": [
+  {
+   "id": "gcxgc",
+   "it": "GC×GC",
+   "en": "GC×GC",
+   "schema": "comprehensive two[- ]dimensional (enantio-)?gas|gc×gc|gcxgc|two-dimensional gas chromatography|flow[- ]modulat|modulation column|modulator|cryogenic-(and|zone)|comprehensive two-dimensional (gc|chromatography)|multidimensional gas"
+  },
+  {
+   "id": "lpgc",
+   "it": "Low Pressure GC-MS",
+   "en": "Low Pressure GC-MS",
+   "schema": "low[- ]pressure gas"
+  },
+  {
+   "id": "fastgc",
+   "it": "Fast GC",
+   "en": "Fast GC",
+   "schema": "fast gc|fast gas chromatography|high-speed gc|fast gc[–-]ms"
+  },
+  {
+   "id": "lcgc",
+   "it": "LC–GC",
+   "en": "LC–GC",
+   "schema": "liquid[–-](liquid-)?gas chromatography|liquid chromatography[–-]comprehensive|high performance liquid chromatography (with|and) comprehensive|off-line combination of (normal phase )?high|liquid-gas"
+  },
+  {
+   "id": "sf",
+   "it": "SFE e SFC",
+   "en": "SFE and SFC",
+   "schema": "supercritical|sfe-sfc|carbon dioxide"
+  },
+  {
+   "id": "enantio",
+   "it": "Enantioselettività",
+   "en": "Enantioselectivity",
+   "schema": "enantio|chiral"
+  },
+  {
+   "id": "mosh",
+   "it": "Oli minerali (MOSH/MOAH)",
+   "en": "Mineral oils (MOSH/MOAH)",
+   "schema": "mineral oil|saturated[- ]hydrocarbon"
+  },
+  {
+   "id": "prep",
+   "it": "Preparazione del campione",
+   "en": "Sample preparation",
+   "schema": "extraction|microextraction|spme|quechers|sample preparation|dilute-and-inject|distillation"
+  },
+  {
+   "id": "pesticidi",
+   "it": "Pesticidi",
+   "en": "Pesticides",
+   "schema": "pesticide"
+  },
+  {
+   "id": "contaminanti",
+   "it": "Ftalati e IPA",
+   "en": "Phthalates and PAHs",
+   "schema": "phthalate|polycyclic aromatic"
+  },
+  {
+   "id": "carotenoidi",
+   "it": "Carotenoidi",
+   "en": "Carotenoids",
+   "schema": "carotenoid"
+  },
+  {
+   "id": "aromi",
+   "it": "Oli essenziali e aromi",
+   "en": "Essential oils and aromas",
+   "schema": "essential oil|volatil|fragrance|terpen|limonoid|aroma"
+  },
+  {
+   "id": "verde",
+   "it": "Chimica verde",
+   "en": "Green chemistry",
+   "schema": "green|sustainab|hydrogen|bio-ethanol|dimethyl carbonate|nitrogen as|miniaturi[sz]|valori[sz]ation"
+  }
+ ]
+}

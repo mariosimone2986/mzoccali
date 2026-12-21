@@ -1,0 +1,10 @@
+Metta qui il CV aggiornato in PDF (un solo file, stesso formato di sempre).
+
+Prima di caricarlo, tolga dal CV le righe con data e luogo di nascita:
+il PDF viene pubblicato sul sito come "CV (PDF)". Se le trova, l'aggiornamento
+si ferma e il sito non cambia.
+
+Dopo il caricamento, l'aggiornamento parte da solo: in pochi minuti il sito
+mostra il nuovo numero di comunicazioni a congresso, il grafico per anno,
+il numero dei premi e il CV scaricabile aggiornato. Se nel CV ci sono premi,
+incarichi o progetti nuovi, riceverà una notifica su GitHub con l'elenco.
