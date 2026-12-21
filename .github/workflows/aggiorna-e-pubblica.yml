@@ -1,0 +1,102 @@
+# Ogni giorno, e ogni volta che si carica un file (per esempio un nuovo CV in cv/):
+#  1. legge il CV e aggiorna congressi, premi e CV scaricabile;
+#  2. aggiorna pubblicazioni, citazioni e h-index da Scopus (o OpenAlex);
+#  3. pubblica il sito su GitHub Pages.
+# Si può lanciare anche a mano dalla scheda Actions.
+name: Aggiorna e pubblica il sito
+
+on:
+  schedule:
+    - cron: "23 5 * * *"   # ogni giorno alle 05:23 UTC
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Installa il lettore di PDF
+        run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils
+
+      - name: Importa l'elenco esportato da Scopus (se ce n'è uno nuovo)
+        run: python scripts/importa_scopus.py data/scopus_documenti.json --se-nuovo
+
+      - name: Leggi il CV
+        # se il CV manca o contiene dati di nascita, il sito resta com'era
+        continue-on-error: true
+        run: python scripts/aggiorna_da_cv.py
+
+      - name: Segnala le novità del CV
+        if: hashFiles('novita_cv.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "Novità nel CV da aggiungere al sito" --body-file novita_cv.md
+          rm novita_cv.md
+
+      - name: Scarica pubblicazioni, citazioni e h-index
+        continue-on-error: true
+        env:
+          SCOPUS_API_KEY: ${{ secrets.SCOPUS_API_KEY }}
+          SCOPUS_INSTTOKEN: ${{ secrets.SCOPUS_INSTTOKEN }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: python scripts/aggiorna_pubblicazioni.py
+
+      - name: Rigenera la pagina delle pubblicazioni
+        run: python scripts/genera_pagine.py
+
+      - name: Salva i dati se sono cambiati
+        run: |
+          git config user.name "aggiornamento-automatico"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/pubblicazioni.json data/cv.json assets/cv-zoccali.pdf pubblicazioni.html en/pubblicazioni.html relatore.html en/relatore.html index.html en/index.html
+          git diff --cached --quiet || (git commit -m "Aggiorna dati del sito" && git push)
+
+      - name: Prepara i file del sito
+        run: |
+          mkdir _site
+          cp -r index.html pubblicazioni.html relatore.html privacy.html en assets data _site/
+          if [ -f CNAME ]; then cp CNAME _site/; fi
+          cp google*.html _site/ 2>/dev/null || true   # file di verifica di Search Console, se c'è
+
+      - name: Indirizzo del sito su GitHub Pages
+        id: pages
+        uses: actions/configure-pages@v6
+
+      - name: Prepara il sito per Google (indirizzi completi, sitemap, robots)
+        env:
+          # di norma l'indirizzo arriva da GitHub Pages (anche con un dominio proprio);
+          # per forzarlo: Settings → Secrets and variables → Actions → Variables → SITO_URL
+          SITO_URL: ${{ vars.SITO_URL || steps.pages.outputs.base_url }}
+        run: python scripts/genera_pagine.py --sito _site --url "$SITO_URL"
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  pubblica:
+    needs: aggiorna
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v5
