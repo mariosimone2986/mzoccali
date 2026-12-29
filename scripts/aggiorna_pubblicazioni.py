@@ -15,6 +15,7 @@ Usa solo la libreria standard di Python 3.9+.
 import datetime
 import json
 import os
+import re
 import pathlib
 import sys
 import urllib.error
@@ -54,6 +55,11 @@ def intero(x):
 
 # ---------------------------------------------------------------- Scopus
 
+TIPI = {"Article": "articolo", "Review": "review", "Book Chapter": "capitolo", "Book": "libro",
+        "Conference Paper": "atti di congresso", "Editorial": "editoriale", "Letter": "lettera",
+        "Note": "nota", "Erratum": "errata corrige"}
+
+
 def da_scopus(chiave, insttoken=None):
     h = {"X-ELS-APIKey": chiave}
     if insttoken:
@@ -83,7 +89,8 @@ def da_scopus(chiave, insttoken=None):
                 "citazioni": intero(v.get("citedby-count")),
                 "url_scheda": link.get("scopus"),
                 "url_citazioni": link.get("scopus-citedby") or link.get("scopus"),
-                "tipo": v.get("subtypeDescription"),
+                "tipo": TIPI.get(v.get("subtypeDescription"), (v.get("subtypeDescription") or "").lower() or None),
+                "scopus_id": (v.get("eid") or "").replace("2-s2.0-", "") or None,
                 "open_access": str(v.get("openaccessFlag", "")).lower() == "true",
                 "url_oa": ("https://doi.org/" + v["prism:doi"]) if v.get("prism:doi") and str(v.get("openaccessFlag", "")).lower() == "true" else None,
             })
@@ -233,14 +240,47 @@ def main():
         print(f"Elenco Scopus mantenuto; articoli nuovi da {dati['fonte']}: {len(nuovi)}.")
         dati = unito
 
-    # Autori completi e riferimenti passano da un aggiornamento all'altro
-    vecchi = {(p.get("doi") or "").lower(): p for p in precedente.get("pubblicazioni", []) if p.get("doi")}
+    # Autori completi, riferimenti e nomi delle riviste passano da un aggiornamento all'altro.
+    # Si riconosce la stessa pubblicazione dal DOI, dall'ID Scopus o dal titolo.
+    semplice = lambda t: re.sub(r"[^a-z0-9]", "", (t or "").lower())[:80]
+
+    def indicizza(voci):
+        ind = {}
+        for v in voci:
+            for k in (("doi", (v.get("doi") or "").lower()), ("id", v.get("scopus_id")), ("t", semplice(v.get("titolo")))):
+                if k[1]:
+                    ind.setdefault(k, v)
+        return ind
+
+    def trova(ind, p):
+        return ((ind.get(("doi", p["doi"].lower())) if p.get("doi") else None)
+                or (ind.get(("id", p.get("scopus_id"))) if p.get("scopus_id") else None)
+                or ind.get(("t", semplice(p.get("titolo")))))
+
+    riserva = []   # l'ultima esportazione dalla pagina autore di Scopus: riviste e riferimenti curati
+    try:
+        esp = json.loads((RADICE / "data" / "scopus_documenti.json").read_text(encoding="utf-8"))
+        for r in (dict(zip(esp["campi"], x)) for x in esp["voci"]):
+            rif = r["fonte"] + (f" {r['volume']}" if r.get("volume") else "") + (f" ({r['numero']})" if r.get("volume") and r.get("numero") else "")
+            rif += f", {r['articolo']}" if r.get("articolo") else (f", {r['pagine']}" if r.get("pagine") else "")
+            riserva.append({"titolo": r["titolo"], "doi": r["doi"] or None, "scopus_id": r["id"], "rivista": r["fonte"],
+                            "riferimento": rif, "autori": r["autori"]})
+    except (OSError, ValueError, KeyError):
+        pass
+    ind_prec, ind_esp = indicizza(precedente.get("pubblicazioni", [])), indicizza(riserva)
     for p in dati["pubblicazioni"]:
-        v = vecchi.get((p.get("doi") or "").lower())
-        if v:
-            for campo in ("autori", "riferimento", "scopus_id"):
-                if not p.get(campo) and v.get(campo):
-                    p[campo] = v[campo]
+        v, e = trova(ind_prec, p) or {}, trova(ind_esp, p) or {}
+        # autori: meglio un elenco completo (dal CV) che uno con «et al.»
+        cand = [x.get("autori") for x in (v, e) if x.get("autori")]
+        completi = [a for a in cand if not a.endswith("et al.")]
+        if (not p.get("autori") or p["autori"].endswith("et al.")) and (completi or cand):
+            p["autori"] = (completi or cand)[0]
+        for campo in ("riferimento", "scopus_id"):
+            if not p.get(campo):
+                p[campo] = e.get(campo) or v.get(campo) or p.get(campo)
+        # Scopus API scrive per esempio «LC GC North America»: si tiene la forma curata
+        if e.get("rivista") or v.get("rivista"):
+            p["rivista"] = e.get("rivista") or v.get("rivista")
 
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import correzioni
