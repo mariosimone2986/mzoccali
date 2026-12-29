@@ -15,12 +15,12 @@
    "citazioni": 0,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105046281492&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105046281492&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "105046281492",
    "open_access": true,
    "url_oa": "https://doi.org/10.1016/j.aca.2026.346060",
    "autori": "G. Rinaldi, M. Zoccali, P.Q. Tranchida, L. Mondello",
-   "riferimento": "Analytica Chimica Acta 1421, 346060",
-   "scopus_id": "105046281492"
+   "riferimento": "Analytica Chimica Acta 1421, 346060"
   },
   {
    "titolo": "Advances in pesticide analysis in food: from miniaturized extraction to advanced chromatographic techniques",
@@ -31,12 +31,12 @@
    "citazioni": 0,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105055290184&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105055290184&origin=inward",
-   "tipo": "Review",
+   "tipo": "review",
+   "scopus_id": "105055290184",
    "open_access": true,
    "url_oa": "https://doi.org/10.1016/j.sampre.2026.100255",
    "autori": "M. Galletta, A. Arena, M. Zoccali, L. Mondello",
-   "riferimento": "Advances in Sample Preparation 20, 100255",
-   "scopus_id": "105055290184"
+   "riferimento": "Advances in Sample Preparation 20, 100255"
   },
   {
    "titolo": "Multi-class supercritical fluid extraction of bioactive compounds from Citrus leaves: Development of a unified strategy for phenols, carotenoids, oxygen heterocyclic compounds and tocopherols",
@@ -47,12 +47,12 @@
    "citazioni": 3,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105044496332&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105044496332&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "105044496332",
    "open_access": true,
    "url_oa": "https://doi.org/10.1016/j.chroma.2026.467263",
    "autori": "G. Cafeo, M. Russo, A. Arena, M. Zoccali, P. Dugo, L. Mondello",
-   "riferimento": "Journal of Chromatography A 1785, 467263",
-   "scopus_id": "105044496332"
+   "riferimento": "Journal of Chromatography A 1785, 467263"
   },
   {
    "titolo": "Supercritical fluid extraction method for multi class bioactives: a sustainable approach to Olea europaea pruning residue valorization",
@@ -63,12 +63,12 @@
    "citazioni": 3,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105032189791&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105032189791&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "105032189791",
    "open_access": true,
    "url_oa": "https://doi.org/10.1016/j.talanta.2026.129640",
    "autori": "G. Cafeo, M. Russo, A. Arena, M. Zoccali, L. Mondello, P. Dugo",
-   "riferimento": "Talanta 305, 129640",
-   "scopus_id": "105032189791"
+   "riferimento": "Talanta 305, 129640"
   },
   {
    "titolo": "Supercritical fluid chromatography in food analysis: a survey of the last three-year period",
@@ -79,12 +79,12 @@
    "citazioni": 1,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105042221801&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105042221801&origin=inward",
-   "tipo": "Review",
+   "tipo": "review",
+   "scopus_id": "105042221801",
    "open_access": true,
    "url_oa": "https://doi.org/10.1039/d6ay00698a",
    "autori": "A. Arena, M. Russo, P. Donato, M. Zoccali, L. Mondello",
-   "riferimento": "Analytical Methods 18 (25), 5174-5190",
-   "scopus_id": "105042221801"
+   "riferimento": "Analytical Methods 18 (25), 5174-5190"
   },
   {
    "titolo": "Static headspace enantioselective comprehensive two-dimensional gas chromatography–time-of-flight mass spectrometry in food analysis: a proof-of-principle study",
@@ -95,12 +95,12 @@
    "citazioni": 0,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105032347633&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105032347633&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "105032347633",
    "open_access": true,
    "url_oa": "https://doi.org/10.1016/j.aca.2026.345335",
    "autori": "M. Galletta, M. Zoccali, I.L. Bonaccorsi, P.Q. Tranchida, L. Mondello",
-   "riferimento": "Analytica Chimica Acta 1401, 345335",
-   "scopus_id": "105032347633"
+   "riferimento": "Analytica Chimica Acta 1401, 345335"
   },
   {
    "titolo": "Innovative analytical techniques used for the investigation of extra virgin olive oil",
@@ -111,12 +111,12 @@
    "citazioni": 3,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105033810034&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105033810034&origin=inward",
-   "tipo": "Review",
+   "tipo": "review",
+   "scopus_id": "105033810034",
    "open_access": false,
    "url_oa": null,
    "autori": "A. Arena, M. Galletta, M. Zoccali, P.Q. Tranchida, L. Mondello",
-   "riferimento": "Analytical and Bioanalytical Chemistry 418 (10), 2959-2973",
-   "scopus_id": "105033810034"
+   "riferimento": "Analytical and Bioanalytical Chemistry 418 (10), 2959-2973"
   },
   {
    "titolo": "Multiresidual analysis of pesticides in white table grapes using hyphenated chromatographic techniques: Compliance and risk assessment",
@@ -127,12 +127,12 @@
    "citazioni": 2,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105031435426&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105031435426&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "105031435426",
    "open_access": true,
    "url_oa": "https://doi.org/10.1016/j.chroma.2026.466799",
    "autori": "G. Rinaldi, D. Donnarumma, A. Ferracane, R. Rigger, M. Obkircher, M. Zoccali, L. Mondello",
-   "riferimento": "Journal of Chromatography A 1771, 466799",
-   "scopus_id": "105031435426"
+   "riferimento": "Journal of Chromatography A 1771, 466799"
   },
   {
    "titolo": "Supercritical Carbon Dioxide Extraction With Dimethyl Carbonate and Bio-Ethanol as Co-Solvents for the Determination of Pesticide Residues in Black Pepper by Low-Pressure Gas Chromatography–Triple Quadrupole Mass Spectrometry",
@@ -143,12 +143,12 @@
    "citazioni": 1,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105029529270&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105029529270&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "105029529270",
    "open_access": true,
    "url_oa": "https://doi.org/10.1002/jssc.70368",
    "autori": "A. Arena, M. Zoccali, L. Mondello",
-   "riferimento": "Journal of Separation Science 49 (2), e70368",
-   "scopus_id": "105029529270"
+   "riferimento": "Journal of Separation Science 49 (2), e70368"
   },
   {
    "titolo": "Dimethyl carbonate as a green organic modifier in supercritical fluid extraction of pesticide residue analysis in apple samples",
@@ -159,12 +159,12 @@
    "citazioni": 3,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105011166985&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105011166985&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "105011166985",
    "open_access": false,
    "url_oa": null,
    "autori": "A. Arena, M. Zoccali, L. Mondello",
-   "riferimento": "Analytical and Bioanalytical Chemistry 418 (2), 633-642",
-   "scopus_id": "105011166985"
+   "riferimento": "Analytical and Bioanalytical Chemistry 418 (2), 633-642"
   },
   {
    "titolo": "Bergamot (Citrus bergamia Risso) leaves as a sustainable source of multi-class bioactives: extraction, chemical profiling, and osteoblast-associated activity",
@@ -175,12 +175,12 @@
    "citazioni": 0,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105058837546&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105058837546&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "105058837546",
    "open_access": true,
    "url_oa": "https://doi.org/10.1039/d6fo04480h",
    "autori": "G. Cafeo, M.G. Rizzo, A. Arena, M. Russo, M. Zoccali, C. Faggio, P. Dugo, L. Mondello",
-   "riferimento": "Food and Function",
-   "scopus_id": "105058837546"
+   "riferimento": "Food and Function"
   },
   {
    "titolo": "Comprehensive two-dimensional gas chromatography–mass spectrometry",
@@ -191,12 +191,12 @@
    "citazioni": 71,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85218849588&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85218849588&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85218849588",
    "open_access": false,
    "url_oa": null,
    "autori": "L. Mondello, C. Cordero, H.-G. Janssen, R.E. Synovec, M. Zoccali, P.Q. Tranchida",
-   "riferimento": "Nature Reviews Methods Primers 5 (1), 7",
-   "scopus_id": "85218849588"
+   "riferimento": "Nature Reviews Methods Primers 5 (1), 7"
   },
   {
    "titolo": "Integrated Analytical System for Comprehensive Two-Dimensional Enantio-Gas Chromatography and Low-Pressure Gas Chromatography Mass Spectrometry Utilizing a Switching Valve: Design and Optimization",
@@ -207,12 +207,12 @@
    "citazioni": 3,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105022712639&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105022712639&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "105022712639",
    "open_access": true,
    "url_oa": "https://doi.org/10.1021/acs.analchem.5c05852",
    "autori": "G. Rinaldi, A. Ferracane, M. Zoccali, L. Mondello",
-   "riferimento": "Analytical Chemistry 97 (46), 25406-25415",
-   "scopus_id": "105022712639"
+   "riferimento": "Analytical Chemistry 97 (46), 25406-25415"
   },
   {
    "titolo": "Optimisation of the quantum yield of carbon quantum dots prepared from bergamot pomace by means of a full factorial experimental design",
@@ -223,12 +223,12 @@
    "citazioni": 15,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105015037924&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105015037924&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "105015037924",
    "open_access": true,
    "url_oa": "https://doi.org/10.1016/j.jece.2025.118472",
    "autori": "E. Zanda, A. Irto, S.G.M. Raccuia, P. Cardiano, G. Lando et al.",
-   "riferimento": "Journal of Environmental Chemical Engineering 13 (5), 118472",
-   "scopus_id": "105015037924"
+   "riferimento": "Journal of Environmental Chemical Engineering 13 (5), 118472"
   },
   {
    "titolo": "Untargeted, pre-targeted and post-targeted analysis of extra-virgin olive oil by using “dilute-and-inject” comprehensive two-dimensional gas chromatography combined with time-of-flight mass spectrometry: a preliminary concept",
@@ -239,12 +239,12 @@
    "citazioni": 2,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105009590426&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105009590426&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "105009590426",
    "open_access": true,
    "url_oa": "https://doi.org/10.1016/j.chroma.2025.466168",
    "autori": "M. Galletta, M. Zoccali, S. Pantò, P.Q. Tranchida, L. Mondello",
-   "riferimento": "Journal of Chromatography A 1758, 466168",
-   "scopus_id": "105009590426"
+   "riferimento": "Journal of Chromatography A 1758, 466168"
   },
   {
    "titolo": "Greener analytical methods for fragrance quality control: Replacing helium with hydrogen and nitrogen in gas chromatography–mass spectrometry/flame ionization detection",
@@ -255,12 +255,12 @@
    "citazioni": 3,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105009585448&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105009585448&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "105009585448",
    "open_access": true,
    "url_oa": "https://doi.org/10.1016/j.chroma.2025.466179",
    "autori": "G. Bechis, A. Arena, C. Bicchi, P. Rubiolo, M. Zoccali, C. Cagliero, L. Mondello",
-   "riferimento": "Journal of Chromatography A 1758, 466179",
-   "scopus_id": "105009585448"
+   "riferimento": "Journal of Chromatography A 1758, 466179"
   },
   {
    "titolo": "Monitoring of 260 pesticides in extra virgin olive oil and risk assessment for consumers within the framework of the European multiannual control program",
@@ -271,28 +271,28 @@
    "citazioni": 16,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85206269107&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85206269107&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85206269107",
    "open_access": true,
    "url_oa": "https://doi.org/10.1016/j.foodchem.2024.141528",
    "autori": "A. Ferracane, A. Arena, D. Donnarumma, I. Hayenga, R. Rigger, M. Zoccali, L. Mondello",
-   "riferimento": "Food Chemistry 464, 141528",
-   "scopus_id": "85206269107"
+   "riferimento": "Food Chemistry 464, 141528"
   },
   {
    "titolo": "Improvements in materials for microextraction techniques in pesticide analysis of fruit juices: Update of the last decade",
-   "rivista": "Trac Trends in Analytical Chemistry",
+   "rivista": "TrAC - Trends in Analytical Chemistry",
    "anno": 2024,
    "data": "2024-11-01",
    "doi": "10.1016/j.trac.2024.117911",
    "citazioni": 15,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85201450214&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85201450214&origin=inward",
-   "tipo": "Review",
+   "tipo": "review",
+   "scopus_id": "85201450214",
    "open_access": true,
    "url_oa": "https://doi.org/10.1016/j.trac.2024.117911",
    "autori": "A. Arena, M. Zoccali, A. Ferracane, L. Mondello",
-   "riferimento": "TrAC - Trends in Analytical Chemistry 180, 117911",
-   "scopus_id": "85201450214"
+   "riferimento": "TrAC - Trends in Analytical Chemistry 180, 117911"
   },
   {
    "titolo": "Cryogenic-zone-compression gas chromatography-mass spectrometry for the determination of 16 polycyclic aromatic hydrocarbons in extra virgin olive oil",
@@ -303,12 +303,12 @@
    "citazioni": 8,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85200862905&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85200862905&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85200862905",
    "open_access": true,
    "url_oa": "https://doi.org/10.1016/j.chroma.2024.465248",
    "autori": "A. Arena, M. Zoccali, P.Q. Tranchida, L. Mondello",
-   "riferimento": "Journal of Chromatography A 1732, 465248",
-   "scopus_id": "85200862905"
+   "riferimento": "Journal of Chromatography A 1732, 465248"
   },
   {
    "titolo": "Flow-modulation comprehensive two-dimensional enantio-gas chromatography: A valid and flexible alternative to heart-cutting multidimensional enantio-gas chromatography",
@@ -319,12 +319,12 @@
    "citazioni": 6,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85191231792&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85191231792&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85191231792",
    "open_access": true,
    "url_oa": "https://doi.org/10.1016/j.talanta.2024.126137",
    "autori": "M. Galletta, M. Zoccali, C. Malegori, P. Oliveri, P.Q. Tranchida, L. Mondello, M. Mondello",
-   "riferimento": "Talanta 275, 126137",
-   "scopus_id": "85191231792"
+   "riferimento": "Talanta 275, 126137"
   },
   {
    "titolo": "A dilute-and-inject liquid-gas chromatography-mass spectrometry method for the analysis of sixteen polycyclic aromatic hydrocarbons in extra-virgin olive oil",
@@ -335,28 +335,28 @@
    "citazioni": 13,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85193636631&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85193636631&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85193636631",
    "open_access": true,
    "url_oa": "https://doi.org/10.1016/j.aca.2024.342740",
    "autori": "A. Arena, A. Ferracane, M. Zoccali, P.Q. Tranchida, L. Mondello",
-   "riferimento": "Analytica Chimica Acta 1312, 342740",
-   "scopus_id": "85193636631"
+   "riferimento": "Analytica Chimica Acta 1312, 342740"
   },
   {
    "titolo": "Views on the uses of comprehensive two-dimensional gas chromatography-mass spectrometry in food analysis over the literature period 2018–2023",
-   "rivista": "Trac Trends in Analytical Chemistry",
+   "rivista": "TrAC - Trends in Analytical Chemistry",
    "anno": 2024,
    "data": "2024-05-01",
    "doi": "10.1016/j.trac.2024.117671",
    "citazioni": 32,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85189553410&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85189553410&origin=inward",
-   "tipo": "Review",
+   "tipo": "review",
+   "scopus_id": "85189553410",
    "open_access": true,
    "url_oa": "https://doi.org/10.1016/j.trac.2024.117671",
    "autori": "P.Q. Tranchida, M. Zoccali, L. Mondello",
-   "riferimento": "TrAC - Trends in Analytical Chemistry 174, 117671",
-   "scopus_id": "85189553410"
+   "riferimento": "TrAC - Trends in Analytical Chemistry 174, 117671"
   },
   {
    "titolo": "Determination of mineral oil hydrocarbon contamination in Citrus essential oils by using on-line liquid-gas chromatography: critical aspects",
@@ -367,12 +367,12 @@
    "citazioni": 2,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85165985942&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85165985942&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85165985942",
    "open_access": false,
    "url_oa": null,
    "autori": "A. Arena, M. Zoccali, I. Bonaccorsi, M. Mondello, P.Q. Tranchida, L. Mondello",
-   "riferimento": "Analytical and Bioanalytical Chemistry 416 (3), 801-808",
-   "scopus_id": "85165985942"
+   "riferimento": "Analytical and Bioanalytical Chemistry 416 (3), 801-808"
   },
   {
    "titolo": "Direct extraction with acetonitrile of hemp seed oil for the analysis of pesticides by using comprehensive two-dimensional gas chromatography-triple quadrupole mass spectrometry",
@@ -383,12 +383,12 @@
    "citazioni": 18,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85173621605&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85173621605&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85173621605",
    "open_access": true,
    "url_oa": "https://doi.org/10.1016/j.chroma.2023.464432",
    "autori": "A. Arena, A. Ferracane, M. Zoccali, M. Obkircher, H. Sprecher, P.Q. Tranchida, L. Mondello",
-   "riferimento": "Journal of Chromatography A 1710, 464432",
-   "scopus_id": "85173621605"
+   "riferimento": "Journal of Chromatography A 1710, 464432"
   },
   {
    "titolo": "A dilute-and-inject low-pressure gas chromatography-tandem mass spectrometry method for phthalate determination in extra virgin olive oil",
@@ -399,12 +399,12 @@
    "citazioni": 12,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85168261766&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85168261766&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85168261766",
    "open_access": false,
    "url_oa": null,
    "autori": "A. Ferracane, M. Zoccali, A. Arena, P.Q. Tranchida, L. Mondello et al.",
-   "riferimento": "Journal of Separation Science 46 (18), 2300529",
-   "scopus_id": "85168261766"
+   "riferimento": "Journal of Separation Science 46 (18), 2300529"
   },
   {
    "titolo": "Potential of GC-Combustion-MS as a Powerful and Versatile Nitrogen-Selective Detector in Gas Chromatography",
@@ -415,12 +415,12 @@
    "citazioni": 9,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85167827395&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85167827395&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85167827395",
    "open_access": true,
    "url_oa": "https://doi.org/10.1021/acs.analchem.3c01943",
    "autori": "J. García-Bellido, L. Freije-Carrelo, M. Redondo-Velasco, M. Piparo, M. Zoccali, L. Mondello, M. Moldovan, B. Bouyssiere, P. Giusti, A.J.R. Encinar",
-   "riferimento": "Analytical Chemistry 95 (31), 11761-11768",
-   "scopus_id": "85167827395"
+   "riferimento": "Analytical Chemistry 95 (31), 11761-11768"
   },
   {
    "titolo": "Hidden threat lurking in extensive hand hygiene during the Covid-19 pandemic: investigation of sensitizing molecules in gel products by hyphenated chromatography techniques",
@@ -431,12 +431,12 @@
    "citazioni": 6,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85159451538&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85159451538&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85159451538",
    "open_access": true,
    "url_oa": "https://doi.org/10.1007/s00216-023-04714-7",
    "autori": "T.M.G. Salerno, E. Trovato, G. Cafeo, F. Vento, M. Zoccali, P. Donato, P. Dugo, L. Mondello",
-   "riferimento": "Analytical and Bioanalytical Chemistry 415 (17), 3327-3340",
-   "scopus_id": "85159451538"
+   "riferimento": "Analytical and Bioanalytical Chemistry 415 (17), 3327-3340"
   },
   {
    "titolo": "A miniaturized comprehensive approach for total lipidome analysis and vitamin D metabolite quantification in human serum",
@@ -447,12 +447,12 @@
    "citazioni": 5,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85160239095&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85160239095&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85160239095",
    "open_access": false,
    "url_oa": null,
    "autori": "D. Donnarumma, A. Arena, E. Trovato, F. Rigano, M. Zoccali, L. Mondello",
-   "riferimento": "Analytical and Bioanalytical Chemistry 415 (18), 4579-4590",
-   "scopus_id": "85160239095"
+   "riferimento": "Analytical and Bioanalytical Chemistry 415 (18), 4579-4590"
   },
   {
    "titolo": "A method for the determination of 70 pesticides in extra virgin olive oil based on a limited-volume solvent extraction step prior to comprehensive two-dimensional gas chromatography-tandem mass spectrometry",
@@ -463,12 +463,12 @@
    "citazioni": 19,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85144989215&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85144989215&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85144989215",
    "open_access": false,
    "url_oa": null,
    "autori": "A. Arena, M. Zoccali, L. Mondello, P.Q. Tranchida",
-   "riferimento": "Analytical and Bioanalytical Chemistry 415 (13), 2459-2469",
-   "scopus_id": "85144989215"
+   "riferimento": "Analytical and Bioanalytical Chemistry 415 (13), 2459-2469"
   },
   {
    "titolo": "A green and sustainable method for Capsicum volatilome investigation by means of headspace solid-phase microextraction combined with flow-modulated two-dimensional gas chromatography-mass spectrometry using hydrogen as carrier gas",
@@ -479,12 +479,12 @@
    "citazioni": 11,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85146183648&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85146183648&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85146183648",
    "open_access": true,
    "url_oa": "https://doi.org/10.1016/j.greeac.2023.100050",
    "autori": "M. Galletta, M. Zoccali, D. Creti, L. Mondello, P.Q. Tranchida",
-   "riferimento": "Green Analytical Chemistry 4, 100050",
-   "scopus_id": "85146183648"
+   "riferimento": "Green Analytical Chemistry 4, 100050"
   },
   {
    "titolo": "Untargeted and Targeted Analysis by Using Innovative and Automated SPME Methods Combined with Various Chromatographic Techniques",
@@ -495,9 +495,12 @@
    "citazioni": 0,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105049993075&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105049993075&origin=inward",
-   "tipo": "Book Chapter",
+   "tipo": "capitolo",
+   "scopus_id": "105049993075",
    "open_access": false,
-   "url_oa": null
+   "url_oa": null,
+   "autori": "G. Micalizzi, M. Zoccali, E. Trovato, L. Mondello",
+   "riferimento": "Evolution of Solid Phase Microextraction Technology, 249-268"
   },
   {
    "titolo": "Automated sample preparation and fast GC–MS determination of fatty acids in blood samples and dietary supplements",
@@ -508,12 +511,12 @@
    "citazioni": 10,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85140953030&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85140953030&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85140953030",
    "open_access": false,
    "url_oa": null,
    "autori": "A. Ferracane, I. Aloisi, M. Galletta, G. Micalizzi, L. Mondello et al.",
-   "riferimento": "Analytical and Bioanalytical Chemistry 414 (29-30), 8423-8435",
-   "scopus_id": "85140953030"
+   "riferimento": "Analytical and Bioanalytical Chemistry 414 (29-30), 8423-8435"
   },
   {
    "titolo": "Direct analysis of phthalate esters in vegetable oils by means of comprehensive two-dimensional gas chromatography combined with triple quadrupole mass spectrometry",
@@ -524,12 +527,12 @@
    "citazioni": 26,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85134768934&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85134768934&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85134768934",
    "open_access": false,
    "url_oa": null,
    "autori": "A. Arena, M. Zoccali, L. Mondello, P.Q. Tranchida",
-   "riferimento": "Food Chemistry 396, 133721",
-   "scopus_id": "85134768934"
+   "riferimento": "Food Chemistry 396, 133721"
   },
   {
    "titolo": "Analytical evaluation of carotenoids, apocarotenoids, capsaicinoids, and phenolics to assess the effect of a protective treatment on chili peppers dried at different temperatures",
@@ -540,12 +543,12 @@
    "citazioni": 14,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85130814194&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85130814194&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85130814194",
    "open_access": true,
    "url_oa": "https://doi.org/10.1007/s00217-022-04049-0",
    "autori": "M. Grimaldi, A. Cavazza, O. Pitirollo, M. Zoccali, L. Mondello, D. Giuffrida",
-   "riferimento": "European Food Research and Technology 248 (9), 2339-2349",
-   "scopus_id": "85130814194"
+   "riferimento": "European Food Research and Technology 248 (9), 2339-2349"
   },
   {
    "titolo": "Flow-modulated comprehensive two-dimensional gas chromatography combined with time-of-flight mass spectrometry: use of hydrogen as a more sustainable alternative to helium",
@@ -556,12 +559,12 @@
    "citazioni": 23,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85129304423&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85129304423&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85129304423",
    "open_access": false,
    "url_oa": null,
    "autori": "M. Galletta, M. Zoccali, N. Jones, L. Mondello, P.Q. Tranchida",
-   "riferimento": "Analytical and Bioanalytical Chemistry 414 (21), 6371-6378",
-   "scopus_id": "85129304423"
+   "riferimento": "Analytical and Bioanalytical Chemistry 414 (21), 6371-6378"
   },
   {
    "titolo": "Supercritical fluid chromatography-tandem mass spectrometry of oxygen heterocyclic compounds in Citrus essential oils",
@@ -572,12 +575,12 @@
    "citazioni": 19,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85129817405&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85129817405&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85129817405",
    "open_access": false,
    "url_oa": null,
    "autori": "A. Arigò, M. Russo, M.R. Testa Camillo, P. Dugo, L. Mondello, M. Zoccali",
-   "riferimento": "Analytical and Bioanalytical Chemistry 414 (17), 4821-4836",
-   "scopus_id": "85129817405"
+   "riferimento": "Analytical and Bioanalytical Chemistry 414 (17), 4821-4836"
   },
   {
    "titolo": "On-line coupling of supercritical fluid extraction with enantioselective supercritical fluid chromatography-triple quadrupole mass spectrometry for the determination of chiral pesticides in hemp seeds: A proof-of-principle study",
@@ -588,12 +591,12 @@
    "citazioni": 21,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85118478589&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85118478589&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85118478589",
    "open_access": false,
    "url_oa": null,
    "autori": "M. Zoccali, M. Russo, M.R. Testa Camillo, P. Dugo, L. Mondello et al.",
-   "riferimento": "Food Chemistry 373, 131418",
-   "scopus_id": "85118478589"
+   "riferimento": "Food Chemistry 373, 131418"
   },
   {
    "titolo": "Untargeted profiling and differentiation of geographical variants of wine samples using headspace solid-phase microextraction flow-modulated comprehensive two-dimensional gas chromatography with the support of tile-based Fisher ratio analysis",
@@ -604,12 +607,12 @@
    "citazioni": 46,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85121286165&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85121286165&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85121286165",
    "open_access": false,
    "url_oa": null,
    "autori": "P.E. Sudol, M. Galletta, P.Q. Tranchida, M. Zoccali, L. Mondello, R.E. Synovec",
-   "riferimento": "Journal of Chromatography A 1662, 462735",
-   "scopus_id": "85121286165"
+   "riferimento": "Journal of Chromatography A 1662, 462735"
   },
   {
    "titolo": "Biodegradation Potential of Oil-degrading Bacteria Related to the Genus Thalassospira Isolated from Polluted Coastal Area in Mediterranean Sea",
@@ -620,12 +623,12 @@
    "citazioni": 12,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85108278106&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85108278106&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85108278106",
    "open_access": false,
    "url_oa": null,
    "autori": "S. Santisi, M. Zoccali, V. Catania, P. Quatrini, L. Mondello, M. Genovese, S. Cappello",
-   "riferimento": "Soil and Sediment Contamination 31 (3), 316-332",
-   "scopus_id": "85108278106"
+   "riferimento": "Soil and Sediment Contamination 31 (3), 316-332"
   },
   {
    "titolo": "Occurrence of mineral oil hydrocarbons in omega-3 fatty acid dietary supplements",
@@ -636,12 +639,12 @@
    "citazioni": 5,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85118129768&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85118129768&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85118129768",
    "open_access": true,
    "url_oa": "https://doi.org/10.3390/foods10102424",
    "autori": "A. Arena, M. Zoccali, A. Trozzi, P.Q. Tranchida, L. Mondello",
-   "riferimento": "Foods 10 (10), 2424",
-   "scopus_id": "85118129768"
+   "riferimento": "Foods 10 (10), 2424"
   },
   {
    "titolo": "Interlaboratory study of a supercritical fluid chromatography method for the determination of pharmaceutical impurities: Evaluation of multi-systems reproducibility",
@@ -652,28 +655,28 @@
    "citazioni": 27,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85107973437&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85107973437&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85107973437",
    "open_access": false,
    "url_oa": null,
    "autori": "A. Dispas, A. Clarke, A. Grand-Guillaume Perrenoud, L.G. Losacco, J.-L. Veuthey, Q. Gros, J. Molineau, A. Noireau, C. West, F. Salafia, M. Zoccali, L. Mondello, A. Guillen, J. Wang, K. Zhang, P. Jochems, G. Schad, K. Nakajima, S. Horie, J. Joseph, M.K. Parr, P. Billemont, A. Severino, S. Schneider, E. Naegele, D. Kutscher, R. Wikfors, R. Black, L. Ingvaldson, J.O. Da Silva, R. Bennett, E.L. Regalado, T.P.T. Hoang, D. Touboul, Y. Nikolova, M. Kamenova-Nacheva, V. Dimitrov, B.K. Berger, K.A. Schug, S.K. Guillon, F. Mauge, M. Takahashi, Y. Izumi, T. Bamba, F. Rouvière, S. Heinisch, D. Guillarme, P. Hubert",
-   "riferimento": "Journal of Pharmaceutical and Biomedical Analysis 203, 114206",
-   "scopus_id": "85107973437"
+   "riferimento": "Journal of Pharmaceutical and Biomedical Analysis 203, 114206"
   },
   {
    "titolo": "Comprehensive Two-dimensional Chromatography: An Insight into the Analysis of Food and Food Products",
-   "rivista": "Encyclopedia of Analytical Chemistry Applications Theory and Instrumentation",
+   "rivista": "Encyclopedia of Analytical Chemistry: Applications, Theory, and Instrumentation",
    "anno": 2021,
    "data": "2021-08-19",
    "doi": "10.1002/9780470027318.a9763",
    "citazioni": 0,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105055801810&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105055801810&origin=inward",
-   "tipo": "Book Chapter",
+   "tipo": "capitolo",
+   "scopus_id": "105055801810",
    "open_access": false,
    "url_oa": null,
    "autori": "M. Zoccali, F. Cacciola, K. Arena, P. Dugo, L. Mondello",
-   "riferimento": "Encyclopedia of Analytical Chemistry: Applications, Theory, and Instrumentation, 1-32",
-   "scopus_id": "105055801810"
+   "riferimento": "Encyclopedia of Analytical Chemistry: Applications, Theory, and Instrumentation, 1-32"
   },
   {
    "titolo": "Use of a low-cost, lab-made Y-interface for liquid-gas chromatography coupling for the analysis of mineral oils in food samples",
@@ -684,12 +687,12 @@
    "citazioni": 10,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85105732569&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85105732569&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85105732569",
    "open_access": false,
    "url_oa": null,
    "autori": "M. Zoccali, T.M.G. Salerno, P.Q. Tranchida, L. Mondello",
-   "riferimento": "Journal of Chromatography A 1648, 462191",
-   "scopus_id": "85105732569"
+   "riferimento": "Journal of Chromatography A 1648, 462191"
   },
   {
    "titolo": "Determination of multi-pesticide residues in vegetable products using a “reduced-scale” Quechers method and flow-modulated comprehensive two-dimensional gas chromatography-triple quadrupole mass spectrometry",
@@ -700,12 +703,12 @@
    "citazioni": 32,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85103960586&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85103960586&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85103960586",
    "open_access": false,
    "url_oa": null,
    "autori": "A. Ferracane, M. Zoccali, F. Cacciola, P.Q. Tranchida, L. Mondello et al.",
-   "riferimento": "Journal of Chromatography A 1645, 462126",
-   "scopus_id": "85103960586"
+   "riferimento": "Journal of Chromatography A 1645, 462126"
   },
   {
    "titolo": "Evaluation of different internal diameter coated modulation columns within the context of solid-state modulation",
@@ -716,12 +719,12 @@
    "citazioni": 4,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85102030239&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85102030239&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85102030239",
    "open_access": false,
    "url_oa": null,
    "autori": "B. Giocastro, M. Zoccali, P.Q. Tranchida, L. Mondello",
-   "riferimento": "Journal of Separation Science 44 (9), 1923-1930",
-   "scopus_id": "85102030239"
+   "riferimento": "Journal of Separation Science 44 (9), 1923-1930"
   },
   {
    "titolo": "PRELIMINARY OBSERVATIONS ON THE USE OF A NOVEL LOW DUTY CYCLE FLOW MODULATOR FOR COMPREHENSIVE TWO-DIMENSIONAL GAS CHROMATOGRAPHY",
@@ -732,12 +735,12 @@
    "citazioni": 7,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85103399201&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85103399201&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85103399201",
    "open_access": false,
    "url_oa": null,
    "autori": "I. Aloisi, B. Giocastro, A. Ferracane, T.M.G. Salerno, M. Zoccali, P.Q. Tranchida, L. Mondello",
-   "riferimento": "Journal of Chromatography A 1643, 462076",
-   "scopus_id": "85103399201"
+   "riferimento": "Journal of Chromatography A 1643, 462076"
   },
   {
    "titolo": "Development of a novel microwave distillation technique for the isolation of cannabis sativa l. Essential oil and gas chromatography analyses for the comprehensive characterization of terpenes and terpenoids, including their enantio-distribution",
@@ -748,12 +751,12 @@
    "citazioni": 46,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85103919490&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85103919490&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85103919490",
    "open_access": true,
    "url_oa": "https://doi.org/10.3390/molecules26061588",
    "autori": "G. Micalizzi, F. Alibrando, F. Vento, E. Trovato, M. Zoccali, P. Guarnaccia, P. Dugo, L. Mondello",
-   "riferimento": "Molecules 26 (6), 1588",
-   "scopus_id": "85103919490"
+   "riferimento": "Molecules 26 (6), 1588"
   },
   {
    "titolo": "A unique data analysis framework and open source benchmark data set for the analysis of comprehensive two-dimensional gas chromatography software",
@@ -764,12 +767,12 @@
    "citazioni": 27,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85097100870&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85097100870&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85097100870",
    "open_access": false,
    "url_oa": null,
    "autori": "B.A. Weggler, L.M. Dubois, N. Gawlitta, T. Gröger, J. Moncur, L. Mondello, S. Reichenbach, P. Tranchida, Z. Zhao, R. Zimmermann, M. Zoccali, J.-F. Focant",
-   "riferimento": "Journal of Chromatography A 1635, 461721",
-   "scopus_id": "85097100870"
+   "riferimento": "Journal of Chromatography A 1635, 461721"
   },
   {
    "titolo": "Apocarotenoids profiling in different Capsicum species",
@@ -780,41 +783,44 @@
    "citazioni": 31,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85088103634&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85088103634&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85088103634",
    "open_access": false,
    "url_oa": null,
    "autori": "M. Zoccali, D. Giuffrida, F. Salafia, F. Rigano, P. Dugo, M. Casale, L. Mondello",
-   "riferimento": "Food Chemistry 334, 127595",
-   "scopus_id": "85088103634"
+   "riferimento": "Food Chemistry 334, 127595"
   },
   {
    "titolo": "Recent developments in the carotenoid and carotenoid derivatives chromatography-mass spectrometry analysis in food matrices",
-   "rivista": "Trac Trends in Analytical Chemistry",
+   "rivista": "TrAC - Trends in Analytical Chemistry",
    "anno": 2020,
    "data": "2020-11-01",
    "doi": "10.1016/j.trac.2020.116047",
    "citazioni": 30,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85092173290&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85092173290&origin=inward",
-   "tipo": "Review",
+   "tipo": "review",
+   "scopus_id": "85092173290",
    "open_access": false,
    "url_oa": null,
    "autori": "D. Giuffrida, M. Zoccali, L. Mondello",
-   "riferimento": "TrAC - Trends in Analytical Chemistry 132, 116047",
-   "scopus_id": "85092173290"
+   "riferimento": "TrAC - Trends in Analytical Chemistry 132, 116047"
   },
   {
    "titolo": "Cryogenic-and flow-modulation comprehensive two-dimensional gas chromatography– mass spectrometry: Obtaining similar chromatographic performance",
-   "rivista": "LC GC North America",
+   "rivista": "LC-GC North America",
    "anno": 2020,
    "data": "2020-10-01",
    "doi": null,
    "citazioni": 1,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85101785385&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85101785385&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85101785385",
    "open_access": false,
-   "url_oa": null
+   "url_oa": null,
+   "autori": "B. Giocastro, I. Aloisi, M. Zoccali, P.Q. Tranchida, L. Mondello",
+   "riferimento": "LC-GC North America 38 (10), 548-553"
   },
   {
    "titolo": "A lab-developed interface for liquid-gas chromatography coupling based on the use of a modified programmed-temperature-vaporizing injector",
@@ -825,12 +831,12 @@
    "citazioni": 8,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85083885917&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85083885917&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85083885917",
    "open_access": false,
    "url_oa": null,
    "autori": "M. Zoccali, P.Q. Tranchida, L. Mondello",
-   "riferimento": "Journal of Chromatography A 1622, 461096",
-   "scopus_id": "85083885917"
+   "riferimento": "Journal of Chromatography A 1622, 461096"
   },
   {
    "titolo": "Fingerprinting of the Unsaponifiable Fraction of Vegetable Oils by Using Cryogenically-Modulated Comprehensive Two-Dimensional Gas Chromatography-High Resolution Time-of-Flight Mass Spectrometry",
@@ -841,12 +847,12 @@
    "citazioni": 17,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85085347726&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85085347726&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85085347726",
    "open_access": false,
    "url_oa": null,
    "autori": "I. Aloisi, M. Zoccali, P. Dugo, P.Q. Tranchida, L. Mondello",
-   "riferimento": "Food Analytical Methods 13 (7), 1523-1529",
-   "scopus_id": "85085347726"
+   "riferimento": "Food Analytical Methods 13 (7), 1523-1529"
   },
   {
    "titolo": "Analysis of organic sulphur compounds in coal tar by using comprehensive two-dimensional gas chromatography-high resolution time-of-flight mass spectrometry",
@@ -857,12 +863,12 @@
    "citazioni": 11,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85084565117&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85084565117&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85084565117",
    "open_access": true,
    "url_oa": "https://doi.org/10.3390/separations7020026",
    "autori": "I. Aloisi, M. Zoccali, P.Q. Tranchida, L. Mondello",
-   "riferimento": "Separations 7 (2), 26",
-   "scopus_id": "85084565117"
+   "riferimento": "Separations 7 (2), 26"
   },
   {
    "titolo": "Towards the determination of an equivalent standard column set between cryogenic and flow-modulated comprehensive two-dimensional gas chromatography",
@@ -873,12 +879,12 @@
    "citazioni": 11,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85078530314&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85078530314&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85078530314",
    "open_access": false,
    "url_oa": null,
    "autori": "I. Aloisi, T. Schena, B. Giocastro, M. Zoccali, P.Q. Tranchida, E.B. Caramão, L. Mondello",
-   "riferimento": "Analytica Chimica Acta 1105, 231-236",
-   "scopus_id": "85078530314"
+   "riferimento": "Analytica Chimica Acta 1105, 231-236"
   },
   {
    "titolo": "Determination of free apocarotenoids and apocarotenoid esters in human colostrum",
@@ -889,12 +895,12 @@
    "citazioni": 18,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85077624193&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85077624193&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85077624193",
    "open_access": false,
    "url_oa": null,
    "autori": "M. Zoccali, D. Giuffrida, R. Granese, F. Salafia, P. Dugo, L. Mondello",
-   "riferimento": "Analytical and Bioanalytical Chemistry 412 (6), 1335-1342",
-   "scopus_id": "85077624193"
+   "riferimento": "Analytical and Bioanalytical Chemistry 412 (6), 1335-1342"
   },
   {
    "titolo": "Tuberomics: A molecular profiling for the adaption of edible fungi (tuber magnatum pico) to different natural environments",
@@ -905,41 +911,44 @@
    "citazioni": 24,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85078690179&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85078690179&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85078690179",
    "open_access": true,
    "url_oa": "https://doi.org/10.1186/s12864-020-6522-3",
    "autori": "F. Vita, B. Giuntoli, E. Bertolini, C. Taiti, E. Marone, C. D’Ambrosio, E. Trovato, D. Sciarrone, M. Zoccali, R. Balestrini, A. Scaloni, L. Mondello, S. Mancuso, M. Alessio, A. Alpi",
-   "riferimento": "BMC Genomics 21 (1), 90",
-   "scopus_id": "85078690179"
+   "riferimento": "BMC Genomics 21 (1), 90"
   },
   {
    "titolo": "Cannabis testing: Are we missing low-abundance contaminants by skipping sample preparation?",
-   "rivista": "LC GC North America",
+   "rivista": "LC-GC North America",
    "anno": 2020,
    "data": "2020-01-01",
    "doi": null,
    "citazioni": 0,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85102695185&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85102695185&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85102695185",
    "open_access": false,
-   "url_oa": null
+   "url_oa": null,
+   "autori": "M. Zoccali, P.Q. Tranchida, L. Mondello, D.S. Bell, M. Chandler et al.",
+   "riferimento": "LC-GC North America 38 (10), 554-556"
   },
   {
    "titolo": "Carotenoid and Apocarotenoid Analysis by SFE-SFC-QqQ/MS",
-   "rivista": "Methods in Molecular Biology Clifton N J",
+   "rivista": "Methods in Molecular Biology",
    "anno": 2020,
    "data": "2020-01-01",
    "doi": "10.1007/978-1-4939-9952-1_16",
    "citazioni": 10,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85075297559&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85075297559&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85075297559",
    "open_access": false,
    "url_oa": null,
    "autori": "D. Giuffrida, M. Zoccali, L. Mondello",
-   "riferimento": "Methods in Molecular Biology 2083, 209-219",
-   "scopus_id": "85075297559"
+   "riferimento": "Methods in Molecular Biology 2083, 209-219"
   },
   {
    "titolo": "Green extraction approaches for carotenoids and esters: Characterization of native composition from orange peel",
@@ -950,28 +959,28 @@
    "citazioni": 77,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85078612241&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85078612241&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85078612241",
    "open_access": true,
    "url_oa": "https://doi.org/10.3390/antiox8120613",
    "autori": "D.C. Murador, F. Salafia, M. Zoccali, V.V. de Rosso, D. Giuffrida et al.",
-   "riferimento": "Antioxidants 8 (12), 613",
-   "scopus_id": "85078612241"
+   "riferimento": "Antioxidants 8 (12), 613"
   },
   {
    "titolo": "Fast gas chromatography-mass spectrometry: A review of the last decade",
-   "rivista": "Trac Trends in Analytical Chemistry",
+   "rivista": "TrAC - Trends in Analytical Chemistry",
    "anno": 2019,
    "data": "2019-09-01",
    "doi": "10.1016/j.trac.2019.06.006",
    "citazioni": 91,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85067898843&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85067898843&origin=inward",
-   "tipo": "Review",
+   "tipo": "review",
+   "scopus_id": "85067898843",
    "open_access": false,
    "url_oa": null,
    "autori": "M. Zoccali, P.Q. Tranchida, L. Mondello",
-   "riferimento": "TrAC - Trends in Analytical Chemistry 118, 444-452",
-   "scopus_id": "85067898843"
+   "riferimento": "TrAC - Trends in Analytical Chemistry 118, 444-452"
   },
   {
    "titolo": "Determination of the polyphenolic fraction of Pistacia vera L. kernel extracts by comprehensive two-dimensional liquid chromatography coupled to mass spectrometry detection",
@@ -982,28 +991,28 @@
    "citazioni": 37,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85061334675&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85061334675&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85061334675",
    "open_access": false,
    "url_oa": null,
    "autori": "K. Arena, F. Cacciola, D. Mangraviti, M. Zoccali, F. Rigano, N. Marino, P. Dugo, L. Mondello",
-   "riferimento": "Analytical and Bioanalytical Chemistry 411 (19), 4819-4829",
-   "scopus_id": "85061334675"
+   "riferimento": "Analytical and Bioanalytical Chemistry 411 (19), 4819-4829"
   },
   {
    "titolo": "Recent advances in the coupling of carbon dioxide-based extraction and separation techniques",
-   "rivista": "Trac Trends in Analytical Chemistry",
+   "rivista": "TrAC - Trends in Analytical Chemistry",
    "anno": 2019,
    "data": "2019-07-01",
    "doi": "10.1016/j.trac.2019.04.028",
    "citazioni": 45,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85066038965&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85066038965&origin=inward",
-   "tipo": "Review",
+   "tipo": "review",
+   "scopus_id": "85066038965",
    "open_access": false,
    "url_oa": null,
    "autori": "M. Zoccali, P. Donato, L. Mondello",
-   "riferimento": "TrAC - Trends in Analytical Chemistry 116, 158-165",
-   "scopus_id": "85066038965"
+   "riferimento": "TrAC - Trends in Analytical Chemistry 116, 158-165"
   },
   {
    "titolo": "First apocarotenoids profiling of four microalgae strains",
@@ -1014,12 +1023,12 @@
    "citazioni": 20,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85069662466&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85069662466&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85069662466",
    "open_access": true,
    "url_oa": "https://doi.org/10.3390/antiox8070209",
    "autori": "M. Zoccali, D. Giuffrida, F. Salafia, C. Socaciu, K. Skjånes, P. Dugo, L. Mondello",
-   "riferimento": "Antioxidants 8 (7), 209",
-   "scopus_id": "85069662466"
+   "riferimento": "Antioxidants 8 (7), 209"
   },
   {
    "titolo": "Comprehensive two-dimensional gas chromatography-mass spectrometry using milder electron ionization conditions: A preliminary evaluation",
@@ -1030,12 +1039,12 @@
    "citazioni": 21,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85059559226&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85059559226&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85059559226",
    "open_access": false,
    "url_oa": null,
    "autori": "P.Q. Tranchida, I. Aloisi, B. Giocastro, M. Zoccali, L. Mondello",
-   "riferimento": "Journal of Chromatography A 1589, 134-140",
-   "scopus_id": "85059559226"
+   "riferimento": "Journal of Chromatography A 1589, 134-140"
   },
   {
    "titolo": "On-line liquid chromatography-comprehensive two dimensional gas chromatography with dual detection for the analysis of mineral oil and synthetic hydrocarbons in cosmetic lip care products",
@@ -1046,12 +1055,12 @@
    "citazioni": 14,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85055979012&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85055979012&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85055979012",
    "open_access": false,
    "url_oa": null,
    "autori": "M. Zoccali, P.Q. Tranchida, L. Mondello",
-   "riferimento": "Analytica Chimica Acta 1048, 221-226",
-   "scopus_id": "85055979012"
+   "riferimento": "Analytica Chimica Acta 1048, 221-226"
   },
   {
    "titolo": "Use of a recently developed thermal modulator within the context of comprehensive two-dimensional gas chromatography combined with time-of-flight mass spectrometry: Gas flow optimization aspects",
@@ -1062,12 +1071,12 @@
    "citazioni": 11,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85058210823&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85058210823&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85058210823",
    "open_access": false,
    "url_oa": null,
    "autori": "M. Zoccali, B. Giocastro, P.Q. Tranchida, L. Mondello",
-   "riferimento": "Journal of Separation Science 42 (3), 691-697",
-   "scopus_id": "85058210823"
+   "riferimento": "Journal of Separation Science 42 (3), 691-697"
   },
   {
    "titolo": "High-speed GC-MS: Basic theory, practical aspects, and applications",
@@ -1078,12 +1087,12 @@
    "citazioni": 4,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85142059513&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85142059513&origin=inward",
-   "tipo": "Book Chapter",
+   "tipo": "capitolo",
+   "scopus_id": "85142059513",
    "open_access": false,
    "url_oa": null,
    "autori": "P.Q. Tranchida, M. Zoccali, L. Mondello",
-   "riferimento": "Hyphenations of Capillary Chromatography with Mass Spectrometry, 109-132",
-   "scopus_id": "85142059513"
+   "riferimento": "Hyphenations of Capillary Chromatography with Mass Spectrometry, 109-132"
   },
   {
    "titolo": "In-depth qualitative analysis of lime essential oils using the off-line combination of normal phase high performance liquid chromatography and comprehensive two-dimensional gas chromatography-quadrupole mass spectrometry",
@@ -1094,12 +1103,12 @@
    "citazioni": 10,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85075607285&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85075607285&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85075607285",
    "open_access": true,
    "url_oa": "https://doi.org/10.3390/foods8110580",
    "autori": "M. Zoccali, B. Giocastro, I.L. Bonaccorsi, P.Q. Tranchida, L. Mondello et al.",
-   "riferimento": "Foods 8 (11), 580",
-   "scopus_id": "85075607285"
+   "riferimento": "Foods 8 (11), 580"
   },
   {
    "titolo": "Carotenoids and apocarotenoids determination in intact human blood samples by online supercritical fluid extraction-supercritical fluid chromatography-tandem mass spectrometry",
@@ -1110,12 +1119,12 @@
    "citazioni": 51,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85048468094&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85048468094&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85048468094",
    "open_access": false,
    "url_oa": null,
    "autori": "M. Zoccali, D. Giuffrida, F. Salafia, S.V. Giofrè, L. Mondello",
-   "riferimento": "Analytica Chimica Acta 1032, 40-47",
-   "scopus_id": "85048468094"
+   "riferimento": "Analytica Chimica Acta 1032, 40-47"
   },
   {
    "titolo": "Characterization of Limonoids in Citrus Essential Oils by Means of Supercritical Fluid Chromatography Tandem Mass Spectrometry",
@@ -1126,12 +1135,12 @@
    "citazioni": 16,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85048497815&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85048497815&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85048497815",
    "open_access": false,
    "url_oa": null,
    "autori": "M. Zoccali, A. Arigò, M. Russo, F. Salafia, P. Dugo, L. Mondello",
-   "riferimento": "Food Analytical Methods 11 (11), 3257-3266",
-   "scopus_id": "85048497815"
+   "riferimento": "Food Analytical Methods 11 (11), 3257-3266"
   },
   {
    "titolo": "Use of an Online Extraction Technique Coupled to Liquid Chromatography for Determination of Caffeine in Coffee, Tea, and Cocoa",
@@ -1142,12 +1151,12 @@
    "citazioni": 21,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85052740638&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85052740638&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85052740638",
    "open_access": false,
    "url_oa": null,
    "autori": "M. Russo, P. Dugo, C. Fanali, L. Dugo, M. Zoccali, L. Mondello, L. De Gara",
-   "riferimento": "Food Analytical Methods 11 (10), 2637-2644",
-   "scopus_id": "85052740638"
+   "riferimento": "Food Analytical Methods 11 (10), 2637-2644"
   },
   {
    "titolo": "Multidimensional Gas Chromatography Coupled to Combustion-Isotope Ratio Mass Spectrometry/Quadrupole MS with a Low-Bleed Ionic Liquid Secondary Column for the Authentication of Truffles and Products Containing Truffle",
@@ -1158,12 +1167,12 @@
    "citazioni": 34,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85046767081&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85046767081&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85046767081",
    "open_access": false,
    "url_oa": null,
    "autori": "D. Sciarrone, A. Schepis, M. Zoccali, P. Donato, F. Vita, D. Creti, A. Alpi, L. Mondello",
-   "riferimento": "Analytical Chemistry 90 (11), 6610-6617",
-   "scopus_id": "85046767081"
+   "riferimento": "Analytical Chemistry 90 (11), 6610-6617"
   },
   {
    "titolo": "Comparison of different analytical techniques for the analysis of carotenoids in tamarillo (Solanum betaceum Cav.)",
@@ -1174,12 +1183,12 @@
    "citazioni": 55,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85045407189&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85045407189&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85045407189",
    "open_access": false,
    "url_oa": null,
    "autori": "D. Giuffrida, M. Zoccali, A. Arigò, F. Cacciola, C.O. Roa, P. Dugo, L. Mondello",
-   "riferimento": "Archives of Biochemistry and Biophysics 646, 161-167",
-   "scopus_id": "85045407189"
+   "riferimento": "Archives of Biochemistry and Biophysics 646, 161-167"
   },
   {
    "titolo": "Multilevel characterization of marine microbial biodegradation potentiality by means of flow-modulated comprehensive two-dimensional gas chromatography combined with a triple quadrupole mass spectrometer",
@@ -1190,12 +1199,12 @@
    "citazioni": 10,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85043755430&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85043755430&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85043755430",
    "open_access": false,
    "url_oa": null,
    "autori": "M. Zoccali, S. Cappello, L. Mondello",
-   "riferimento": "Journal of Chromatography A 1547, 99-106",
-   "scopus_id": "85043755430"
+   "riferimento": "Journal of Chromatography A 1547, 99-106"
   },
   {
    "titolo": "Quali-quantitative characterization of the volatile constituents in Cordia verbenacea D.C. essential oil exploiting advanced chromatographic approaches and nuclear magnetic resonance analysis",
@@ -1206,12 +1215,12 @@
    "citazioni": 30,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85030777548&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85030777548&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85030777548",
    "open_access": false,
    "url_oa": null,
    "autori": "D. Sciarrone, D. Giuffrida, A. Rotondo, G. Micalizzi, M. Zoccali, S. Pantò, P. Donato, R.G. Rodrigues-das-Dores, L. Mondello",
-   "riferimento": "Journal of Chromatography A 1524, 246-253",
-   "scopus_id": "85030777548"
+   "riferimento": "Journal of Chromatography A 1524, 246-253"
   },
   {
    "titolo": "Direct online extraction and determination by supercritical fluid extraction with chromatography and mass spectrometry of targeted carotenoids from red Habanero peppers (Capsicum chinense Jacq.)",
@@ -1222,12 +1231,12 @@
    "citazioni": 66,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85030840513&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85030840513&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85030840513",
    "open_access": false,
    "url_oa": null,
    "autori": "M. Zoccali, D. Giuffrida, P. Dugo, L. Mondello",
-   "riferimento": "Journal of Separation Science 40 (19), 3905-3913",
-   "scopus_id": "85030840513"
+   "riferimento": "Journal of Separation Science 40 (19), 3905-3913"
   },
   {
    "titolo": "Apocarotenoids determination in Capsicum chinense Jacq. cv. Habanero, by supercritical fluid chromatography-triple-quadrupole/mass spectrometry",
@@ -1238,12 +1247,12 @@
    "citazioni": 56,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85016517048&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85016517048&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85016517048",
    "open_access": false,
    "url_oa": null,
    "autori": "D. Giuffrida, M. Zoccali, S.V. Giofrè, P. Dugo, L. Mondello",
-   "riferimento": "Food Chemistry 231, 316-323",
-   "scopus_id": "85016517048"
+   "riferimento": "Food Chemistry 231, 316-323"
   },
   {
    "titolo": "Miniaturization of the QuEChERS Method in the Fast Gas Chromatography-Tandem Mass Spectrometry Analysis of Pesticide Residues in Vegetables",
@@ -1254,12 +1263,12 @@
    "citazioni": 20,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85011296333&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85011296333&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85011296333",
    "open_access": false,
    "url_oa": null,
    "autori": "M. Zoccali, G. Purcaro, A. Schepis, P.Q. Tranchida, L. Mondello",
-   "riferimento": "Food Analytical Methods 10 (8), 2636-2645",
-   "scopus_id": "85011296333"
+   "riferimento": "Food Analytical Methods 10 (8), 2636-2645"
   },
   {
    "titolo": "Flow-modulated comprehensive two-dimensional gas chromatography combined with a vacuum ultraviolet detector for the analysis of complex mixtures",
@@ -1270,12 +1279,12 @@
    "citazioni": 42,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85016394656&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85016394656&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "85016394656",
    "open_access": false,
    "url_oa": null,
    "autori": "M. Zoccali, K.A. Schug, P. Walsh, J. Smuts, L. Mondello",
-   "riferimento": "Journal of Chromatography A 1497, 135-143",
-   "scopus_id": "85016394656"
+   "riferimento": "Journal of Chromatography A 1497, 135-143"
   },
   {
    "titolo": "Detailed Profiling of the Volatile Oxygenated Fraction of Mandarin Essential Oils by Using the Off-Line Combination of High-Performance Liquid Chromatography and Comprehensive Two-Dimensional Gas Chromatography-Mass Spectrometry",
@@ -1286,12 +1295,12 @@
    "citazioni": 9,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=84990869270&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=84990869270&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "84990869270",
    "open_access": false,
    "url_oa": null,
    "autori": "M. Zoccali, P.Q. Tranchida, I.L. Bonaccorsi, P. Dugo, L. Mondello, G. Dugo",
-   "riferimento": "Food Analytical Methods 10 (4), 1106-1116",
-   "scopus_id": "84990869270"
+   "riferimento": "Food Analytical Methods 10 (4), 1106-1116"
   },
   {
    "titolo": "Improvement of mineral oil saturated and aromatic hydrocarbons determination in edible oil by liquid-liquid-gas chromatography with dual detection",
@@ -1302,12 +1311,12 @@
    "citazioni": 41,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=84954341964&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=84954341964&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "84954341964",
    "open_access": false,
    "url_oa": null,
    "autori": "M. Zoccali, L. Barp, M. Beccaria, D. Sciarrone, G. Purcaro, L. Mondello",
-   "riferimento": "Journal of Separation Science 39 (3), 623-631",
-   "scopus_id": "84954341964"
+   "riferimento": "Journal of Separation Science 39 (3), 623-631"
   },
   {
    "titolo": "Analysis of the sesquiterpene fraction of citrus essential oils by using the off-line combination of high performance liquid chromatography and gas chromatography-based methods: A comparative study",
@@ -1318,12 +1327,12 @@
    "citazioni": 17,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=84944276472&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=84944276472&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "84944276472",
    "open_access": true,
    "url_oa": "https://doi.org/10.1002/ffj.3262",
    "autori": "M. Zoccali, I.L. Bonaccorsi, P.Q. Tranchida, P. Dugo, L. Mondello, G. Dugo",
-   "riferimento": "Flavour and Fragrance Journal 30 (6), 411-422",
-   "scopus_id": "84944276472"
+   "riferimento": "Flavour and Fragrance Journal 30 (6), 411-422"
   },
   {
    "titolo": "Determination of phthalate esters in vegetable oils using direct immersion solid-phase microextraction and fast gas chromatography coupled with triple quadrupole mass spectrometry",
@@ -1334,12 +1343,12 @@
    "citazioni": 58,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=84940788135&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=84940788135&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "84940788135",
    "open_access": false,
    "url_oa": null,
    "autori": "L. Barp, G. Purcaro, F.A. Franchina, M. Zoccali, D. Sciarrone, Q. Tranchida, L. Mondello",
-   "riferimento": "Analytica Chimica Acta 887, 237-244",
-   "scopus_id": "84940788135"
+   "riferimento": "Analytica Chimica Acta 887, 237-244"
   },
   {
    "titolo": "On-line combination of high performance liquid chromatography with comprehensive two-dimensional gas chromatography-triple quadrupole mass spectrometry: A proof of principle study",
@@ -1350,12 +1359,12 @@
    "citazioni": 30,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=84922258573&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=84922258573&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "84922258573",
    "open_access": false,
    "url_oa": null,
    "autori": "M. Zoccali, P.Q. Tranchida, L. Mondello",
-   "riferimento": "Analytical Chemistry 87 (3), 1911-1918",
-   "scopus_id": "84922258573"
+   "riferimento": "Analytical Chemistry 87 (3), 1911-1918"
   },
   {
    "titolo": "Gas velocity at the point of re-injection: An additional parameter in comprehensive two-dimensional gas chromatography optimization",
@@ -1366,12 +1375,12 @@
    "citazioni": 19,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=84884981217&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=84884981217&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "84884981217",
    "open_access": false,
    "url_oa": null,
    "autori": "P.Q. Tranchida, M. Zoccali, F.A. Franchina, A. Cotroneo, P. Dugo, L. Mondello",
-   "riferimento": "Journal of Chromatography A 1314, 216-223",
-   "scopus_id": "84884981217"
+   "riferimento": "Journal of Chromatography A 1314, 216-223"
   },
   {
    "titolo": "A direct sensitivity comparison between flow-modulated comprehensive 2D and 1D GC in untargeted and targeted MS-based experiments",
@@ -1382,12 +1391,12 @@
    "citazioni": 20,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=84883583655&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=84883583655&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "84883583655",
    "open_access": false,
    "url_oa": null,
    "autori": "P.Q. Tranchida, F.A. Franchina, M. Zoccali, I. Bonaccorsi, F. Cacciola, L. Mondello",
-   "riferimento": "Journal of Separation Science 36 (17), 2746-2752",
-   "scopus_id": "84883583655"
+   "riferimento": "Journal of Separation Science 36 (17), 2746-2752"
   },
   {
    "titolo": "The off-line combination of high performance liquid chromatography and comprehensive two-dimensional gas chromatography-mass spectrometry: A powerful approach for highly detailed essential oil analysis",
@@ -1398,12 +1407,12 @@
    "citazioni": 41,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=84881317322&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=84881317322&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "84881317322",
    "open_access": false,
    "url_oa": null,
    "autori": "P.Q. Tranchida, M. Zoccali, I. Bonaccorsi, P. Dugo, L. Mondello, G. Dugo",
-   "riferimento": "Journal of Chromatography A 1305, 276-284",
-   "scopus_id": "84881317322"
+   "riferimento": "Journal of Chromatography A 1305, 276-284"
   },
   {
    "titolo": "Solid-phase microextraction with fast GC combined with a high-speed triple quadrupole mass spectrometer for targeted and untargeted food analysis",
@@ -1414,12 +1423,12 @@
    "citazioni": 14,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=84879674851&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=84879674851&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "84879674851",
    "open_access": false,
    "url_oa": null,
    "autori": "P.Q. Tranchida, M. Zoccali, L. Schipilliti, D. Sciarrone, P. Dugo, L. Mondello",
-   "riferimento": "Journal of Separation Science 36 (13), 2145-2150",
-   "scopus_id": "84879674851"
+   "riferimento": "Journal of Separation Science 36 (13), 2145-2150"
   },
   {
    "titolo": "Untargeted and targeted comprehensive two-dimensional GC analysis using a novel unified high-speed triple quadrupole mass spectrometer",
@@ -1430,12 +1439,12 @@
    "citazioni": 44,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=84873085297&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=84873085297&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "84873085297",
    "open_access": false,
    "url_oa": null,
    "autori": "P.Q. Tranchida, F.A. Franchina, M. Zoccali, S. Pantò, D. Sciarrone, P. Dugo, L. Mondello",
-   "riferimento": "Journal of Chromatography A 1278, 153-159",
-   "scopus_id": "84873085297"
+   "riferimento": "Journal of Chromatography A 1278, 153-159"
   },
   {
    "titolo": "Fast gas chromatography combined with a high-speed triple quadrupole mass spectrometer for the analysis of unknown and target citrus essential oil volatiles",
@@ -1446,12 +1455,12 @@
    "citazioni": 12,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=84872851237&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=84872851237&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "84872851237",
    "open_access": false,
    "url_oa": null,
    "autori": "P.Q. Tranchida, M. Zoccali, F.A. Franchina, I. Bonaccorsi, P. Dugo, L. Mondello",
-   "riferimento": "Journal of Separation Science 36 (3), 511-516",
-   "scopus_id": "84872851237"
+   "riferimento": "Journal of Separation Science 36 (3), 511-516"
   },
   {
    "titolo": "Comparison of two different multidimensional liquid-gas chromatography interfaces for determination of mineral oil saturated hydrocarbons in foodstuffs",
@@ -1462,12 +1471,12 @@
    "citazioni": 30,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=84873721748&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=84873721748&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "84873721748",
    "open_access": false,
    "url_oa": null,
    "autori": "G. Purcaro, M. Zoccali, P.Q. Tranchida, L. Barp, S. Moret, L. Conte, P. Dugo, L. Mondello",
-   "riferimento": "Analytical and Bioanalytical Chemistry 405 (2-3), 1077-1084",
-   "scopus_id": "84873721748"
+   "riferimento": "Analytical and Bioanalytical Chemistry 405 (2-3), 1077-1084"
   },
   {
    "titolo": "Measurement of fundamental chromatography parameters in conventional and split-flow comprehensive two-dimensional gas chromatography-mass spectrometry: A focus on the importance of second-dimension injection efficiency",
@@ -1478,12 +1487,12 @@
    "citazioni": 8,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=84872110551&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=84872110551&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "84872110551",
    "open_access": false,
    "url_oa": null,
    "autori": "P.Q. Tranchida, M. Zoccali, F.A. Franchina, P. Dugo, L. Mondello",
-   "riferimento": "Journal of Separation Science 36 (1), 212-218",
-   "scopus_id": "84872110551"
+   "riferimento": "Journal of Separation Science 36 (1), 212-218"
   },
   {
    "titolo": "Determination of saturated-hydrocarbon contamination in baby foods by using on-line liquid-gas chromatography and off-line liquid chromatography-comprehensive gas chromatography combined with mass spectrometry",
@@ -1494,12 +1503,12 @@
    "citazioni": 31,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=84866327578&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=84866327578&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "84866327578",
    "open_access": false,
    "url_oa": null,
    "autori": "L. Mondello, M. Zoccali, G. Purcaro, F.A. Franchina, D. Sciarrone, S. Moret, L. Conte, P.Q. Tranchida",
-   "riferimento": "Journal of Chromatography A 1259, 221-226",
-   "scopus_id": "84866327578"
+   "riferimento": "Journal of Chromatography A 1259, 221-226"
   },
   {
    "titolo": "Rapid multidimensional liquid-gas chromatography for the analysis of saturated hydrocarbon contamination in foods containing vegetable oil",
@@ -1510,9 +1519,12 @@
    "citazioni": 2,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=84856847921&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=84856847921&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "84856847921",
    "open_access": false,
-   "url_oa": null
+   "url_oa": null,
+   "autori": "P. Dugo, L. Mondello, P.Q. Tranchida, M. Zoccali",
+   "riferimento": "LC GC Europe 25 (1), 1-6"
   },
   {
    "titolo": "A rapid multidimensional liquid-gas chromatography method for the analysis of mineral oil saturated hydrocarbons in vegetable oils",
@@ -1523,12 +1535,12 @@
    "citazioni": 43,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=80053300878&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=80053300878&origin=inward",
-   "tipo": "Article",
+   "tipo": "articolo",
+   "scopus_id": "80053300878",
    "open_access": false,
    "url_oa": null,
    "autori": "P.Q. Tranchida, M. Zoccali, G. Purcaro, S. Moret, L. Conte, M. Beccaria, P. Dugo, L. Mondello",
-   "riferimento": "Journal of Chromatography A 1218 (42), 7476-7480",
-   "scopus_id": "80053300878"
+   "riferimento": "Journal of Chromatography A 1218 (42), 7476-7480"
   }
  ],
  "citazioni_per_anno": {
