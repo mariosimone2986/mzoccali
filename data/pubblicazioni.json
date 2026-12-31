@@ -1,9 +1,9 @@
 {
  "fonte": "Scopus",
- "aggiornato": "2026-12-30",
+ "aggiornato": "2026-12-31",
  "profilo_url": "https://www.scopus.com/authid/detail.uri?authorId=54975058100",
  "documenti": 96,
- "citazioni": 1922,
+ "citazioni": 1923,
  "h_index": 27,
  "pubblicazioni": [
   {
@@ -348,7 +348,7 @@
    "anno": 2024,
    "data": "2024-05-01",
    "doi": "10.1016/j.trac.2024.117671",
-   "citazioni": 32,
+   "citazioni": 33,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85189553410&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85189553410&origin=inward",
    "tipo": "review",
@@ -1551,15 +1551,15 @@
   "2015": 34,
   "2016": 34,
   "2017": 53,
-  "2018": 119,
+  "2018": 120,
   "2019": 123,
   "2020": 186,
   "2021": 235,
-  "2022": 282,
+  "2022": 283,
   "2023": 226,
   "2024": 263,
   "2025": 254,
-  "2026": 373
+  "2026": 380
  },
  "citazioni_per_anno_fonte": "OpenAlex"
 }
