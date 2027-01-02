@@ -1,9 +1,9 @@
 {
  "fonte": "Scopus",
- "aggiornato": "2027-01-01",
+ "aggiornato": "2027-01-02",
  "profilo_url": "https://www.scopus.com/authid/detail.uri?authorId=54975058100",
  "documenti": 96,
- "citazioni": 1925,
+ "citazioni": 1928,
  "h_index": 27,
  "pubblicazioni": [
   {
@@ -188,7 +188,7 @@
    "anno": 2025,
    "data": "2025-12-01",
    "doi": "10.1038/s43586-024-00379-3",
-   "citazioni": 72,
+   "citazioni": 74,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85218849588&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85218849588&origin=inward",
    "tipo": "articolo",
@@ -956,7 +956,7 @@
    "anno": 2019,
    "data": "2019-12-01",
    "doi": "10.3390/antiox8120613",
-   "citazioni": 77,
+   "citazioni": 78,
    "url_scheda": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85078612241&origin=inward",
    "url_citazioni": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85078612241&origin=inward",
    "tipo": "articolo",
@@ -1559,7 +1559,8 @@
   "2023": 226,
   "2024": 263,
   "2025": 254,
-  "2026": 383
+  "2026": 384,
+  "2027": 1
  },
  "citazioni_per_anno_fonte": "OpenAlex"
 }
